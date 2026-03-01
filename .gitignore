@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Optional: virtual envs
+.venv/
+venv/
+
+# Optional: IDE
+.vscode/
+.idea/
