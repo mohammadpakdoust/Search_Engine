@@ -232,4 +232,4 @@ This project demonstrates the core ideas behind modern search engines in a simpl
 
 ---
 
-*MCDA 5580 · Information Retrieval · Assignment 1*
+*MCDA 5580*
